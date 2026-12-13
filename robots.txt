@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shrishantjha4-byte.github.io/shrishantjha4-byte.github.io-/sitemap.xml
